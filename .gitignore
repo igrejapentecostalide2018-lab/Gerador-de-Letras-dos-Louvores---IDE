@@ -1,0 +1,40 @@
+# --- PROTOCOLO DE SEGURANÇA: MUSICOLOGIA PRO v22.0 ---
+
+# Dependências (Nunca enviar ao GitHub)
+node_modules/
+.pnp
+.pnp.js
+
+# Build / Produção
+dist/
+build/
+
+# Variáveis de Ambiente (CRÍTICO: Blindagem da API Key)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs e Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Vercel / Deploy
+.vercel

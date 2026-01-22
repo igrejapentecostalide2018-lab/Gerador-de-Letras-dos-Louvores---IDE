@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Musicologia Ministerial</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              ministerial: {
+                bg: '#1e3a8a' /* O Azul do Fundo (Blue-900 ajustado) */,
+                card: '#ffffff' /* Branco Puro */,
+                text: '#1f2937' /* Cinza Escuro */,
+              },
+              gold: {
+                DEFAULT: '#cfa156' /* O Dourado Exato da Imagem */,
+                hover: '#b88d46',
+              },
+            },
+            boxShadow: {
+              premium: '0 10px 30px -5px rgba(0, 0, 0, 0.2)',
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        background-color: #1e3a8a; /* Garante fundo azul mesmo se o JS falhar */
+        margin: 0;
+      }
+      /* Scrollbar Fina */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+/* 1. IMPORTAÇÃO DE FONTE PROFISSIONAL (OBRIGATÓRIO NO TOPO PARA EVITAR ERRO VITE) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+
+/* 2. DIRETIVAS DO TAILWIND (MOVIDAS PARA BAIXO DO IMPORT) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. RESET GLOBAL E FUNDO */
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* Garante que o fundo da página inteira seja o Azul Ministerial */
+  background-color: #1a3c5e;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 4. BARRA DE ROLAGEM PERSONALIZADA (SCROLLBAR) */
+/* Esta classe '.custom-scrollbar' é usada no seu App.jsx */
+
+/* Largura da barra */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* Fundo da trilha (onde a barra corre) */
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(241, 245, 249, 0.5); /* Slate-100 transparente */
+  border-radius: 4px;
+}
+
+/* A "pegada" da barra (o que você arrasta) */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1; /* Slate-300 */
+  border-radius: 4px;
+  border: 2px solid transparent; /* Cria um respiro visual */
+  background-clip: content-box;
+}
+
+/* Cor ao passar o mouse */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8; /* Slate-400 */
+}
+
+/* 5. AJUSTES DE SELEÇÃO DE TEXTO */
+::selection {
+  background-color: #cfa156; /* Dourado */
+  color: white;
+}
